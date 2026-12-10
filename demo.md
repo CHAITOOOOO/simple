@@ -1,10 +1,10 @@
-This is the first line!
+This is the first line.
 
-This is the second line!!!!
+This is the second line!
 
 And the third 
 
 Not an end
 
-At a final fourth line!!!!
+At a final fourth line.
 
